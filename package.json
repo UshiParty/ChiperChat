@@ -1,0 +1,20 @@
+{
+  "name": "cipherchat-v3",
+  "version": "3.0.0",
+  "description": "CipherChat v3 — anonymous, end-to-end encrypted random + direct chat with a Game Arena (Quoridor, Chess, Connect Four, Tic-Tac-Toe) and the Specter mascot.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["chat", "e2ee", "socket.io", "quoridor"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}

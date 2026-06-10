@@ -1,0 +1,26 @@
+# Runtime data — must live on a Railway Volume, never in git
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Logs & scratch
+*.log
+server.log
+srv.log
+
+# Local notes / binaries
+*.docx
+Users
+Users.pub
+
+# Dependencies (Railway runs `npm install` itself)
+node_modules/
+
+# Scratch test drivers & screenshots (throwaway)
+_*.js
+/shots/
+
+# OS
+.DS_Store
+Thumbs.db

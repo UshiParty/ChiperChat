@@ -6,15 +6,21 @@
   "scripts": {
     "start": "node server.js"
   },
-  "keywords": ["chat", "e2ee", "socket.io", "quoridor"],
+  "keywords": [
+    "chat",
+    "e2ee",
+    "socket.io",
+    "quoridor"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "engines": {
-    "node": ">=18"
+    "node": ">=22.5.0"
   },
   "dependencies": {
     "express": "^5.2.1",
+    "nodemailer": "^8.0.10",
     "socket.io": "^4.8.3"
   }
 }
